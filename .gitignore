@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Fichiers système Mac et Windows
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires Excel
+~$*.xlsx
