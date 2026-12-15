@@ -7,7 +7,13 @@ def taux_de_change(forex, devise_origine, devise_cible):
     Renvoie, pour chaque date, le nombre d'unités de devise_cible
     obtenues avec 1 unité de devise_origine.
 
-    Exemple : de "EUR" vers "USD", on obtient environ 1,1 dollar pour 1 euro.
+    Paramètres :
+        forex (pd.DataFrame) : taux de change, dates en index et une paire par colonne (ex. "EURUSD")
+        devise_origine (str) : devise de départ (ex. "USD")
+        devise_cible (str) : devise d'arrivée (ex. "EUR")
+
+    Renvoie :
+        pd.Series : taux de change de chaque jour
     """
     
     paire_directe = devise_origine + devise_cible
@@ -26,8 +32,14 @@ def convertir_prix(prix, devise_origine, devise_cible, forex):
     """
     Convertit des prix d'une devise à une autre.
 
-    prix : un tableau (une date par ligne, une action par colonne)
-    ou une série (par exemple un benchmark).
+    Paramètres :
+        prix (pd.DataFrame) : prix des actions, dates en index et une action par colonne
+        devise_origine (str) : devise des prix (ex. "USD")
+        devise_cible (str) : devise souhaitée (ex. "EUR")
+        forex (pd.DataFrame) : taux de change, dates en index et une paire par colonne
+
+    Renvoie :
+        pd.DataFrame : prix convertis dans la devise souhaitée
     """
     # Même devise : rien à convertir
     if devise_origine == devise_cible:
