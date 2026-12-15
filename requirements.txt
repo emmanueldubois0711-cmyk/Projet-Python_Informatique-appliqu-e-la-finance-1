@@ -1,0 +1,11 @@
+# Packages nécessaires au projet.
+# Pour tous les installer, lancer depuis le dossier du projet :
+#     pip install -r requirements.txt
+
+pandas        # tableaux de données et calculs des indices
+numpy         # calculs mathématiques (volatilité, rendements,...)
+matplotlib    # graphiques
+plotly        # graphiques interactifs pour l'e-mail
+scipy         # régression pour le bêta et l'alpha
+openpyxl      # lecture du fichier Excel par pandas
+wrds          # connexion à la base WRDS (script d'extraction)
